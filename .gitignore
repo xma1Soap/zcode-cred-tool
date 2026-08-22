@@ -1,0 +1,13 @@
+node_modules/
+*.exe
+zcode-cred-tool-linux-x64
+zcode-cred-tool-linux-arm64
+zcode-cred-tool-next
+zcode-cred-tool-next.exe
+*.bun-build
+*-00000000.bun-build
+run/
+*.log
+credentials.json
+zcode-proxy-credential.json
+.env

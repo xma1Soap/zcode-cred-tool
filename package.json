@@ -1,0 +1,18 @@
+{
+  "name": "zcode-cred-tool",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "nothing",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xma1Soap/zcode-cred-tool.git"
+  },
+  "homepage": "https://github.com/xma1Soap/zcode-cred-tool",
+  "scripts": {
+    "start": "bun run zcode-cred-tool.ts ui",
+    "build": "bun build --compile zcode-cred-tool.ts --outfile zcode-cred-tool.exe",
+    "build:linux-x64": "bun build --compile --target bun-linux-x64 zcode-cred-tool.ts --outfile zcode-cred-tool-linux-x64",
+    "build:linux-arm64": "bun build --compile --target bun-linux-arm64 zcode-cred-tool.ts --outfile zcode-cred-tool-linux-arm64"
+  }
+}
